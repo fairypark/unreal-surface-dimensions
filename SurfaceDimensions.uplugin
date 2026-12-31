@@ -1,0 +1,20 @@
+{
+  "FileVersion": 3,
+  "Version": 102,
+  "VersionName": "0.1.2",
+  "FriendlyName": "Surface Dimensions",
+  "Description": "Prototyping blocks with real dimensions printed on their faces. Labels follow scale and rotation in the editor.",
+  "Category": "Level Design",
+  "CreatedBy": "Surface Dimensions contributors",
+  "CreatedByURL": "https://github.com/fairypark/unreal-surface-dimensions",
+  "DocsURL": "https://github.com/fairypark/unreal-surface-dimensions",
+  "EnabledByDefault": false,
+  "CanContainContent": true,
+  "IsBetaVersion": true,
+  "Installed": false,
+  "SupportedTargetPlatforms": ["Win64"],
+  "Modules": [
+    { "Name": "SurfaceDimensions", "Type": "Runtime", "LoadingPhase": "Default", "PlatformAllowList": ["Win64"] },
+    { "Name": "SurfaceDimensionsEditor", "Type": "Editor", "LoadingPhase": "PostEngineInit", "PlatformAllowList": ["Win64"] }
+  ]
+}
